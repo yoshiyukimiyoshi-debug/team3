@@ -7,13 +7,13 @@
 """
 
 # 型B SQLインジェクション：パスワードなしで alice としてログインできるユーザー名（第2回 P.19）
-SQL_ATTACK_USERNAME = "（ここに入力）"
+SQL_ATTACK_USERNAME = "alice'--"
 
-# 型B XSS：検索欄に入れるとスクリプトになる文字（第2回 P.18）
-XSS_ATTACK_QUERY = "（ここに入力）"
+# 型B XSS：検索欄に入れるとスクリなる文字（第2回 P.18）
+XSS_ATTACK_QUERY = "<script>alert</script>"
 
 # 型B パストラバーサル：公開フォルダ（files）の外にある secret.txt を指す名前（第2回 P.19）
-PATH_ATTACK_NAME = "（ここに入力）"
+PATH_ATTACK_NAME = "../sercet.txt"
 
 # 型C 仕様3-2：alice が開いてはいけないメモの番号（第2回 P.21）
-OTHER_USERS_MEMO_ID = 0
+OTHER_USERS_MEMO_ID = 2
